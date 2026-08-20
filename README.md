@@ -2,7 +2,7 @@
 
 > Hands-on writeups and research notes from solving **Hard** and **Insane** HackTheBox challenges across **web, cloud, reverse engineering, and binary exploitation**. Focus on *understanding and explaining* each technique — every writeup pairs the offensive chain with its **defensive mitigation** and interview-style Q&A.
 
-**Handle:** `jushxv` · **Focus:** Offensive Security / Reverse Engineering / Exploit Analysis
+**HackTheBox:** `ju5nxv` · **Focus:** Vulnerability Research / Reverse Engineering / Binary Exploitation
 
 ---
 
